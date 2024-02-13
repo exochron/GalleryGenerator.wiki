@@ -16,6 +16,7 @@ externals:
     Libs/LibStub:
         url: https://repos.wowace.com/wow/libstub/trunk
         curse-slug: libstub
+
 tools-used:
     - gallery-generator
 ```
