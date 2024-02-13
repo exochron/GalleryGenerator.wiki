@@ -17,3 +17,24 @@ magick mogrify -crop 960x817+10+113 01_front.jpg
 magick mogrify -crop 880x800+10+130 02_screen.jpg
 magick mogrify -crop 1225x800+10+130 03_options.jpg
 ```
+
+In Linux Bash:
+```
+#!/bin/bash
+
+# use project folder as working directory
+cd "/.../World of Warcraft/_retail_/Interface/AddOns/MyAddon"
+
+# switch into Images sub folder
+cd Images || return
+
+# move most recent screenshot into ./Images with specific name
+mv "$(ls -dtr1 ../../../../Screenshots/* | tail -1)" 03_options.jpg
+mv "$(ls -dtr1 ../../../../Screenshots/* | tail -1)" 02_screen.jpg
+mv "$(ls -dtr1 ../../../../Screenshots/* | tail -1)" 01_front.jpg
+
+# using imagick mogrify to crop images
+magick mogrify -crop 960x817+10+113 01_front.jpg
+magick mogrify -crop 880x800+10+130 02_screen.jpg
+magick mogrify -crop 1225x800+10+130 03_options.jpg
+```
