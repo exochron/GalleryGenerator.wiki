@@ -21,7 +21,7 @@ tools-used:
     - gallery-generator
 ```
 Please keep in mind, that we don't like to publish the Screenshot.lua and Images. That would just bloat the zip-file unnecessarily.
-Therefore you should not load the Screenshot.lua in you published toc-file.
+Therefore you should not load the Screenshot.lua in your published toc-file.
 
 **MyAddon.toc**
 ```
